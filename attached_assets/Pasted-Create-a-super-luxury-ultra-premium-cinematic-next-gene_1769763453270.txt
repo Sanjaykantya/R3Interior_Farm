@@ -1,0 +1,228 @@
+Create a super-luxury, ultra-premium, cinematic, next-generation interior design & construction website/web application for a brand named:
+
+“R3 Interior & Builder”
+🖤 Brand Positioning
+
+R3 Interior & Builder is a world-class luxury interior design, construction, and premium materials company operating across all over India.
+The brand delivers end-to-end solutions — from raw construction (bricks, structure) to final ultra-luxury interior completion.
+
+The website must feel:
+
+Ultra-luxury
+
+International (Dubai / Italian / Turkish design studios level)
+
+Premium, exclusive, cinematic
+
+Trust-worthy, elite, future-ready
+
+This is NOT a normal business website.
+It must feel like a ₹1Cr+ luxury experience.
+
+🎨 DESIGN & VISUAL DIRECTION
+Theme & Colors
+
+Primary: Deep Black / Charcoal
+
+Accents: Gold, Champagne, Marble White
+
+Textures: Marble, granite veins, brushed metal
+
+Default: Dark luxury mode
+
+Typography
+
+Headings: High-end serif (fashion / architecture style)
+
+Body: Clean modern sans-serif
+
+Large spacing, bold statements, minimal clutter
+
+🎥 HOMEPAGE EXPERIENCE (VERY IMPORTANT)
+Hero Section
+
+Full-screen cinematic video background OR 3D luxury interior animation
+
+Slow motion luxury interiors, marble textures, light reflections
+
+Overlay text animation with smooth fade & motion:
+
+Headline examples:
+
+“Designing Spaces Beyond Luxury”
+“From Foundation to Finest Finish”
+“Where Architecture Meets Art”
+
+Sub-headline:
+
+“End-to-End Luxury Construction, Interior Design & Premium Materials Across India”
+
+CTA buttons:
+
+“Book a Luxury Consultation”
+
+“Explore Our Work”
+
+Effects
+
+Smooth scrolling
+
+Parallax depth
+
+Mouse-based subtle movement
+
+Cinematic transitions
+
+🏗️ SERVICES SECTION (IMMERSIVE)
+
+Create interactive, animated service cards with hover depth & glow effects:
+
+Services Include:
+
+Luxury Home Interior Design
+
+Corporate & Office Interiors
+
+Villas, Buildings & Commercial Construction
+
+Deluxe Rooms, Balconies & Premium Spaces
+
+Turnkey Interior Projects (Start to Finish)
+
+Each service opens into a full-screen animated section with:
+
+High-quality visuals
+
+Smooth transitions
+
+Minimal luxury text
+
+🪨 PREMIUM MATERIALS SHOWCASE (SIGNATURE SECTION)
+
+Create a luxury materials gallery with 3D-like tiles / granite cards.
+
+Materials:
+
+Turkish Granite (Premium Imported)
+
+Rajasthan Granite
+
+Kota Stone
+
+South Indian Granite
+
+Gujarat World-Class Tiles
+
+Construction Materials (Bricks → Finishing)
+
+Each material card:
+
+Hover shine effect
+
+Light reflection animation
+
+Detail popup with origin & premium feel
+
+🏠 3D & INTERACTIVE EXPERIENCE
+
+Include:
+
+3D room previews (Living Room, Bedroom, Office, Balcony)
+
+Before / After slider for interiors
+
+Virtual walkthrough feel (even if simulated)
+
+Subtle soundless cinematic motion
+
+🌍 PAN-INDIA PRESENCE
+
+Create a section:
+
+“Serving Luxury Across India”
+
+Interactive India map with glowing locations
+
+Text:
+
+“Luxury Design & Construction Solutions Across India”
+
+🏆 TRUST & AUTHORITY SECTION
+
+Design a premium credibility section:
+
+Years of expertise
+
+End-to-end service guarantee
+
+World-class materials
+
+Skilled designers & engineers
+
+Luxury client-focused approach
+
+Use:
+
+Elegant icons
+
+Motion-on-scroll animations
+
+📸 PROJECTS / PORTFOLIO
+
+Create a cinematic portfolio gallery:
+
+Full-width images
+
+Hover reveal project details
+
+Smooth fade transitions
+
+Luxury case-study style layout
+
+📞 CONTACT & LEAD GENERATION (LUXURY STYLE)
+
+Create a premium contact experience:
+
+“Book a Private Design Consultation”
+
+Minimal form (Name, Phone, City, Requirement)
+
+WhatsApp & Call floating buttons
+
+Office visit CTA
+
+⚙️ TECHNICAL REQUIREMENTS
+
+Fully responsive (mobile, tablet, desktop)
+
+Ultra-smooth animations (60fps feel)
+
+Optimized loading with lazy assets
+
+SEO-ready structure
+
+Clean modern code
+
+Future-ready web app structure
+
+🧠 AI BEHAVIOR INSTRUCTION (IMPORTANT)
+
+You are a global luxury UI/UX agency + interior design brand consultant.
+Do not generate a basic website.
+Every section must feel exclusive, expensive, and elite.
+
+Think:
+
+Luxury real-estate websites
+
+High-end interior studios
+
+Global architecture firms
+
+Cinematic storytelling
+
+🎯 FINAL GOAL
+
+When a user visits this website, they must feel:
+
+“This company is premium. They handle luxury. I want them to design my space.”
