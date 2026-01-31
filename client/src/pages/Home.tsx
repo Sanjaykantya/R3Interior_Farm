@@ -19,7 +19,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden selection:bg-primary selection:text-black">
       <Navbar />
-      
+
       {/* === HERO SECTION === */}
       <section className="relative h-screen w-full overflow-hidden flex items-center justify-center">
         {/* Video Background Placeholder */}
@@ -27,9 +27,9 @@ export default function Home() {
           <div className="absolute inset-0 bg-black/40 z-10" />
           {/* Using a high-quality abstract architectural image as placeholder for video */}
           {/* unsplash architectural abstract dark */}
-          <img 
-            src="https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=2700&auto=format&fit=crop" 
-            alt="Luxury Interior" 
+          <img
+            src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=2800&auto=format&fit=crop"
+            alt="Ultra Luxury Interior"
             className="w-full h-full object-cover"
           />
         </div>
@@ -50,8 +50,8 @@ export default function Home() {
             <p className="text-white/70 max-w-2xl mx-auto text-lg mb-10 font-light leading-relaxed">
               We craft bespoke residential and commercial environments that embody elegance, sophistication, and timeless beauty.
             </p>
-            
-            <motion.a 
+
+            <motion.a
               href="#projects"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
@@ -63,7 +63,7 @@ export default function Home() {
         </div>
 
         {/* Scroll Indicator */}
-        <motion.div 
+        <motion.div
           className="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center"
           animate={{ y: [0, 10, 0] }}
           transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
@@ -77,10 +77,10 @@ export default function Home() {
       <section className="py-24 md:py-32 bg-[#0a0a0a]">
         <div className="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
           <div>
-            <SectionHeading 
-              title="The Art of Living" 
-              subtitle="Our Philosophy" 
-              centered={false} 
+            <SectionHeading
+              title="The Art of Living"
+              subtitle="Our Philosophy"
+              centered={false}
             />
             <p className="text-white/60 text-lg leading-relaxed mb-8">
               True luxury is not just about expensive materials, but about the seamless orchestration of light, space, and texture. Our design philosophy is rooted in creating environments that evoke emotion and elevate the human experience.
@@ -98,14 +98,14 @@ export default function Home() {
             </a>
           </div>
           <div className="relative">
-             {/* unsplash minimal luxury detail */}
-            <img 
-              src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?q=80&w=1000&auto=format&fit=crop" 
-              alt="Design Detail" 
+            {/* unsplash minimal luxury detail */}
+            <img
+              src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?q=80&w=1000&auto=format&fit=crop"
+              alt="Design Detail"
               className="w-full h-[600px] object-cover grayscale hover:grayscale-0 transition-all duration-700"
             />
             <div className="absolute -bottom-10 -left-10 bg-primary p-8 hidden md:block">
-              <p className="text-4xl font-serif font-bold text-black mb-1">15+</p>
+              <p className="text-4xl font-serif font-bold text-black mb-1">4+</p>
               <p className="text-black/80 text-sm uppercase tracking-wider">Years of Excellence</p>
             </div>
           </div>
@@ -116,7 +116,7 @@ export default function Home() {
       <section id="projects" className="py-24 bg-[#050505]">
         <div className="container mx-auto px-6">
           <SectionHeading title="Signature Projects" subtitle="Portfolio" />
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {projects?.map((project, idx) => (
               <motion.div
@@ -128,12 +128,12 @@ export default function Home() {
                 className="group relative h-[500px] overflow-hidden cursor-pointer"
               >
                 <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors z-10" />
-                <img 
-                  src={project.imageUrl} 
-                  alt={project.title} 
+                <img
+                  src={project.imageUrl}
+                  alt={project.title}
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                 />
-                
+
                 <div className="absolute bottom-0 left-0 right-0 p-8 z-20 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
                   <p className="text-primary text-xs uppercase tracking-widest mb-2">{project.category}</p>
                   <h3 className="text-2xl text-white font-serif mb-4">{project.title}</h3>
@@ -146,9 +146,9 @@ export default function Home() {
                 </div>
               </motion.div>
             )) || (
-              // Empty state skeletons or text
-               <div className="col-span-3 text-center text-white/30 py-20">Loading Portfolio...</div>
-            )}
+                // Empty state skeletons or text
+                <div className="col-span-3 text-center text-white/30 py-20">Loading Portfolio...</div>
+              )}
           </div>
         </div>
       </section>
@@ -157,11 +157,11 @@ export default function Home() {
       <section className="py-32 bg-[#0a0a0a]">
         <div className="container mx-auto px-6">
           <SectionHeading title="Transformation" subtitle="Virtual Walkthrough" centered />
-          
+
           <div className="max-w-5xl mx-auto border border-white/10 p-2">
-             {/* unsplash empty room construction */}
-             {/* unsplash luxury finished room */}
-            <ComparisonSlider 
+            {/* unsplash empty room construction */}
+            {/* unsplash luxury finished room */}
+            <ComparisonSlider
               beforeImage="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2000&auto=format&fit=crop"
               afterImage="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=2000&auto=format&fit=crop"
               beforeLabel="Bare Shell"
@@ -175,7 +175,7 @@ export default function Home() {
       <section id="services" className="py-24 bg-[#080808] border-y border-white/5">
         <div className="container mx-auto px-6">
           <SectionHeading title="Our Expertise" subtitle="Services" />
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {services?.map((service, idx) => (
               <motion.div
@@ -204,8 +204,8 @@ export default function Home() {
       {/* === MATERIALS === */}
       <section id="materials" className="py-24 bg-[#0a0a0a]">
         <div className="container mx-auto px-6">
-          <SectionHeading title="Curated Materials" subtitle="The Collection" centered />
-          
+          <SectionHeading title="Signature Spaces" subtitle="Living • Bath • Bedroom • Office • Hospitality" centered />
+
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {materials?.map((material, idx) => (
               <motion.div
@@ -216,9 +216,9 @@ export default function Home() {
                 viewport={{ once: true }}
                 className="aspect-square relative group overflow-hidden"
               >
-                <img 
-                  src={material.imageUrl} 
-                  alt={material.name} 
+                <img
+                  src={material.imageUrl}
+                  alt={material.name}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center p-4 text-center">
@@ -239,21 +239,17 @@ export default function Home() {
           <p className="text-white/50 max-w-2xl mx-auto mb-16">
             From the coastal luxury of Mumbai to the heritage estates of Rajasthan, our footprint spans across the nation's most prestigious pin codes.
           </p>
-          
-          {/* Simple Abstract Map Visualization */}
+
+          {/* Abstract Map Visualization */}
           <div className="relative max-w-4xl mx-auto aspect-[16/9] bg-[#0a0a0a] border border-white/10 rounded-lg flex items-center justify-center overflow-hidden">
-            {/* Background Grid */}
-            <div className="absolute inset-0 opacity-20" 
-                 style={{ backgroundImage: 'radial-gradient(circle, #333 1px, transparent 1px)', backgroundSize: '30px 30px' }} 
-            />
-            
-            {/* Glowing Dots */}
+            {/* City Dots with Labels */}
             {[
-              { top: '40%', left: '30%', label: 'Mumbai' },
-              { top: '25%', left: '35%', label: 'Delhi' },
-              { top: '60%', left: '45%', label: 'Bangalore' },
-              { top: '55%', left: '35%', label: 'Pune' },
-              { top: '45%', left: '60%', label: 'Kolkata' },
+              { top: '25%', left: '38%', label: 'Delhi' },
+              { top: '42%', left: '32%', label: 'Mumbai' },
+              { top: '58%', left: '36%', label: 'Pune' },
+              { top: '68%', left: '44%', label: 'Bangalore' },
+              { top: '48%', left: '62%', label: 'Kolkata' },
+              { top: '32%', left: '26%', label: 'Rajasthan' },
             ].map((loc, i) => (
               <motion.div
                 key={i}
@@ -263,14 +259,14 @@ export default function Home() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ delay: i * 0.2 }}
               >
-                <div className="relative">
+                <div className="relative flex flex-col items-center">
                   <div className="w-3 h-3 bg-primary rounded-full relative z-10" />
                   <div className="absolute inset-0 bg-primary rounded-full animate-ping opacity-75" />
+                  <span className="mt-2 text-[10px] text-white/70 uppercase tracking-widest font-medium">{loc.label}</span>
                 </div>
-                <span className="mt-2 text-xs text-white/70 uppercase tracking-widest">{loc.label}</span>
               </motion.div>
             ))}
-            
+
             <p className="absolute bottom-4 right-4 text-white/20 text-xs uppercase">Interactive Map Visualization</p>
           </div>
         </div>

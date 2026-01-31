@@ -61,6 +61,29 @@ export const api = {
       },
     },
   },
+  admin: {
+    leads: {
+      create: {
+        method: 'POST' as const,
+        path: '/api/admin/leads',
+        input: z.object({
+          name: z.string().min(2),
+          email: z.string().email().optional(),
+          phone: z.string().min(10),
+          city: z.string().optional(),
+          message: z.string().min(1),
+          source: z.enum(["website", "telegram", "api"]).default("website"),
+        }),
+        responses: {
+          200: z.object({
+            success: z.boolean(),
+            message: z.string(),
+          }),
+          400: errorSchemas.validation,
+        },
+      },
+    },
+  },
 };
 
 export function buildUrl(path: string, params?: Record<string, string | number>): string {
